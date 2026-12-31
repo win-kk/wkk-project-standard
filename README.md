@@ -9,8 +9,9 @@ WPS works with single-agent and multi-agent workflows, and can be used with any 
 1. Read [STANDARD.md](STANDARD.md) to understand the principles and project lifecycle.
 2. Copy the six files in [templates/](templates/) into a new project.
 3. Adapt the documents to the project's actual scope; keep them concise.
-4. Follow the project-start, code-review, and release checklists in [checklists/](checklists/).
-5. Keep [TASKS.md](templates/TASKS.md) current as work progresses.
+4. Follow the [project initialization checklist](checklists/project-init.md), then the code-review and release checklists in [checklists/](checklists/).
+5. Use the [AI project kickoff prompt](prompts/project-kickoff.md) with your preferred coding assistant.
+6. Keep [TASKS.md](templates/TASKS.md) current as work progresses.
 
 ## Core project documents
 
@@ -43,7 +44,8 @@ Use the approval gates in `STANDARD.md` for risky or irreversible work, includin
 - `STANDARD.md` — the WPS standard and lifecycle.
 - `AGENTS.md` — instructions for contributors working on this standard repository.
 - `templates/` — the six reusable project-document templates.
-- `checklists/` — practical project-start, review, and release checklists.
+- `checklists/` — practical project initialization, review, and release checklists.
+- `prompts/` — reusable prompts for AI-assisted project planning and kickoff.
 - `examples/` — an example showing how to apply the standard.
 
 ## Versioning
